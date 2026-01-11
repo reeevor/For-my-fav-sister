@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I Am Really Sorry</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#ffffff;
+  overflow:hidden;
+}
+
+.card{
+  position:relative;
+  width:90%;
+  max-width:700px;
+  padding:60px 40px;
+  text-align:center;
+  animation:fadeIn 1.5s ease forwards;
+}
+
+/* Text styles */
+.small-text{
+  font-size:18px;
+  color:#6b6b6b;
+  margin-bottom:10px;
+  opacity:0;
+  animation:slideUp 1s ease forwards;
+  animation-delay:0.4s;
+}
+
+.title{
+  font-size:32px;
+  font-weight:700;
+  color:#5f6c7b;
+  margin-bottom:10px;
+  opacity:0;
+  animation:slideUp 1s ease forwards;
+  animation-delay:0.7s;
+}
+
+.sorry{
+  font-size:70px;
+  font-weight:900;
+  color:#20b15a;
+  letter-spacing:2px;
+  margin-bottom:20px;
+  transform:scale(0.8);
+  opacity:0;
+  animation:popIn 1s ease forwards;
+  animation-delay:1s;
+}
+
+.bottom-text{
+  font-size:20px;
+  color:#444;
+  line-height:1.6;
+  opacity:0;
+  animation:slideUp 1s ease forwards;
+  animation-delay:1.4s;
+}
+
+/* Floral decorations */
+.flower{
+  position:absolute;
+  width:180px;
+  height:260px;
+  background:url("flower.png") no-repeat center;
+  background-size:contain;
+  opacity:0;
+  animation:fadeIn 2s ease forwards;
+}
+
+/* LEFT FLOWER */
+.flower.left{
+  top:-30px;
+  left:-30px;
+  transform:rotate(0deg);
+}
+
+/* RIGHT FLOWER — FIXED */
+.flower.right{
+  bottom:-30px;
+  right:-30px;
+  transform:scaleX(-1); /* IMAGE MIRROR */
+}
+
+/* Simple floral look using gradients */
+.flower{
+  position:absolute;
+  width:200px;
+  height:200px;
+  background:url("flower.png") no-repeat center;
+  background-size:contain;
+  opacity:0;
+  animation:fadeIn 2s ease forwards;
+}
+
+/* Animations */
+@keyframes fadeIn{
+  from{opacity:0}
+  to{opacity:1}
+}
+
+@keyframes slideUp{
+  from{transform:translateY(20px);opacity:0}
+  to{transform:translateY(0);opacity:1}
+}
+
+@keyframes popIn{
+  from{transform:scale(0.8);opacity:0}
+  to{transform:scale(1);opacity:1}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div class="flower left"></div>
+  <div class="flower right"></div>
+
+  <div class="small-text">I know you're feline hurt</div>
+
+  <div class="title">I AM REALLY</div>
+
+  <div class="sorry">SORRY</div>
+
+  <div class="bottom-text">
+    I paw-mise not to do it again,<br>
+    so please fur-give me?
+  </div>
+</div>
+
+</body>
+</html>
